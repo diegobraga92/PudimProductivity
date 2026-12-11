@@ -35,6 +35,9 @@
             "mealplan.item.created",
             "mealplan.item.updated",
             "mealplan.item.deleted",
+            "workout.routine.created",
+            "workout.routine.updated",
+            "workout.routine.deleted",
             "stale"
           ]
         },
@@ -234,6 +237,59 @@
     "mealPlanItemRef": {
       "type": "object",
       "description": "Minimal reference for a deleted meal plan item.",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string", "format": "uuid" }
+      }
+    },
+
+    "workoutExercise": {
+      "type": "object",
+      "description": "One ordered exercise inside a workout routine.",
+      "required": ["id", "name", "position", "sets", "rest_seconds"],
+      "properties": {
+        "id": { "type": "string", "format": "uuid" },
+        "name": { "type": "string" },
+        "position": { "type": "integer", "minimum": 0 },
+        "sets": { "type": "integer", "minimum": 1 },
+        "reps": {
+          "anyOf": [{ "type": "integer", "minimum": 1 }, { "type": "null" }],
+          "description": "Repetitions per set, or null for time-based exercises."
+        },
+        "weight_kg": {
+          "anyOf": [{ "type": "number", "minimum": 0 }, { "type": "null" }],
+          "description": "Optional added weight in kilograms, or null."
+        },
+        "duration_seconds": {
+          "anyOf": [{ "type": "integer", "minimum": 1 }, { "type": "null" }],
+          "description": "Duration per set, or null for rep-based exercises."
+        },
+        "rest_seconds": { "type": "integer", "minimum": 0 },
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" }
+      }
+    },
+
+    "workoutRoutine": {
+      "type": "object",
+      "description": "Workout routine with all exercises; sent for every routine change.",
+      "required": ["id", "name", "notes", "exercises", "created_at", "updated_at"],
+      "properties": {
+        "id": { "type": "string", "format": "uuid" },
+        "name": { "type": "string" },
+        "notes": { "type": "string" },
+        "exercises": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/workoutExercise" }
+        },
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" }
+      }
+    },
+
+    "workoutRoutineRef": {
+      "type": "object",
+      "description": "Minimal reference for a deleted workout routine.",
       "required": ["id"],
       "properties": {
         "id": { "type": "string", "format": "uuid" }
@@ -513,6 +569,30 @@
           "properties": {
             "type": { "const": "mealplan.item.deleted" },
             "payload": { "$ref": "#/$defs/mealPlanItemRef" }
+          },
+          "required": ["payload"]
+        },
+        {
+          "description": "Workout routine created. Payload: workoutRoutine.",
+          "properties": {
+            "type": { "const": "workout.routine.created" },
+            "payload": { "$ref": "#/$defs/workoutRoutine" }
+          },
+          "required": ["payload"]
+        },
+        {
+          "description": "Workout routine or one of its exercises changed. Payload: complete workoutRoutine.",
+          "properties": {
+            "type": { "const": "workout.routine.updated" },
+            "payload": { "$ref": "#/$defs/workoutRoutine" }
+          },
+          "required": ["payload"]
+        },
+        {
+          "description": "Workout routine deleted. Payload: workoutRoutineRef.",
+          "properties": {
+            "type": { "const": "workout.routine.deleted" },
+            "payload": { "$ref": "#/$defs/workoutRoutineRef" }
           },
           "required": ["payload"]
         },

@@ -1,0 +1,460 @@
+openapi: "3.2.0"
+info:
+  title: Workout API
+  version: "0.1.0"
+  license:
+    name: MIT
+    url: https://github.com/diegobraga92/PudimProductivity/blob/main/LICENSE
+
+servers:
+  - url: /
+    description: Current server
+
+paths:
+  /api/v1/workouts:
+    get:
+      operationId: listWorkoutRoutines
+      summary: List workout routines
+      description: Returns every routine with its exercises in display order.
+      security: []
+      tags:
+        - Workouts
+      responses:
+        "200":
+          description: A list of workout routines.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkoutRoutine"
+        "500":
+          description: Internal server error.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    post:
+      operationId: createWorkoutRoutine
+      summary: Create a workout routine
+      description: Creates a routine together with its ordered exercises.
+      security: []
+      tags:
+        - Workouts
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WorkoutRoutineRequest"
+      responses:
+        "201":
+          description: Routine created.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkoutRoutine"
+        "400":
+          description: Validation error.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /api/v1/workouts/catalog:
+    get:
+      operationId: listWorkoutExerciseCatalog
+      summary: List the bundled exercise catalog
+      description: Returns localized exercise names and search aliases for the workout editor.
+      security: []
+      tags:
+        - Workouts
+      responses:
+        "200":
+          description: The curated exercise catalog.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkoutCatalogEntry"
+        "500":
+          description: The embedded catalog could not be loaded.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /api/v1/workouts/{routineId}:
+    get:
+      operationId: getWorkoutRoutine
+      summary: Get a workout routine
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+      responses:
+        "200":
+          description: The routine with its exercises.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkoutRoutine"
+        "404":
+          description: Routine not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    put:
+      operationId: updateWorkoutRoutine
+      summary: Replace a workout routine
+      description: Replaces the mutable fields and the complete exercise list.
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WorkoutRoutineRequest"
+      responses:
+        "200":
+          description: Routine updated.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkoutRoutine"
+        "400":
+          description: Validation error.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Routine not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    delete:
+      operationId: deleteWorkoutRoutine
+      summary: Delete a workout routine
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+      responses:
+        "204":
+          description: Routine deleted.
+        "404":
+          description: Routine not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+
+  /api/v1/workouts/{routineId}/exercises:
+    get:
+      operationId: listWorkoutExercises
+      summary: List the exercises of a routine
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+      responses:
+        "200":
+          description: The routine's exercises in display order.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkoutExercise"
+        "404":
+          description: Routine not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    post:
+      operationId: createWorkoutExercise
+      summary: Add an exercise to a routine
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WorkoutExerciseRequest"
+      responses:
+        "201":
+          description: Exercise created.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkoutExercise"
+        "400":
+          description: Validation error.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Routine not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /api/v1/workouts/{routineId}/exercises/{exerciseId}:
+    put:
+      operationId: updateWorkoutExercise
+      summary: Update an exercise
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+        - $ref: "#/components/parameters/exerciseId"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WorkoutExerciseRequest"
+      responses:
+        "200":
+          description: Exercise updated.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkoutExercise"
+        "400":
+          description: Validation error.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Routine or exercise not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+    delete:
+      operationId: deleteWorkoutExercise
+      summary: Delete an exercise
+      security: []
+      tags:
+        - Workouts
+      parameters:
+        - $ref: "#/components/parameters/routineId"
+        - $ref: "#/components/parameters/exerciseId"
+      responses:
+        "204":
+          description: Exercise deleted; later positions are compacted.
+        "404":
+          description: Routine or exercise not found.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+
+components:
+  parameters:
+    routineId:
+      name: routineId
+      in: path
+      required: true
+      description: The workout routine UUID.
+      schema:
+        type: string
+        format: uuid
+    exerciseId:
+      name: exerciseId
+      in: path
+      required: true
+      description: The workout exercise UUID.
+      schema:
+        type: string
+        format: uuid
+
+  schemas:
+    WorkoutCatalogEntry:
+      type: object
+      required:
+        [id, names, aliases, category, equipment, movement_pattern, primary_muscles]
+      properties:
+        id:
+          type: string
+        names:
+          $ref: "#/components/schemas/WorkoutCatalogNames"
+        aliases:
+          type: array
+          items:
+            type: string
+        category:
+          type: string
+        equipment:
+          type: string
+        movement_pattern:
+          type: string
+        primary_muscles:
+          type: array
+          items:
+            type: string
+
+    WorkoutCatalogNames:
+      type: object
+      required: [en, pt-BR]
+      properties:
+        en:
+          type: string
+        pt-BR:
+          type: string
+
+    WorkoutExerciseRequest:
+      type: object
+      required: [name, sets]
+      properties:
+        id:
+          type: string
+          format: uuid
+          description: Existing exercise ID; omitted for new exercises.
+        name:
+          type: string
+          maxLength: 120
+        sets:
+          type: integer
+          minimum: 1
+          maximum: 100
+        reps:
+          type: [integer, "null"]
+          minimum: 1
+          maximum: 10000
+          description: Repetitions per set, or null for time-based exercises.
+        weight_kg:
+          type: [number, "null"]
+          minimum: 0
+          maximum: 10000
+          description: Optional added weight in kilograms.
+        duration_seconds:
+          type: [integer, "null"]
+          minimum: 1
+          maximum: 86400
+          description: Duration per set, or null for rep-based exercises.
+        rest_seconds:
+          type: integer
+          minimum: 0
+          maximum: 3600
+          default: 60
+          description: Rest between sets.
+
+    WorkoutRoutineRequest:
+      type: object
+      required: [name, exercises]
+      properties:
+        name:
+          type: string
+          maxLength: 120
+        notes:
+          type: string
+          maxLength: 2000
+        exercises:
+          type: array
+          minItems: 1
+          description: Exercise order in the routine; positions come from this order.
+          items:
+            $ref: "#/components/schemas/WorkoutExerciseRequest"
+
+
+    WorkoutExercise:
+      type: object
+      required:
+        [
+          id,
+          name,
+          position,
+          sets,
+          reps,
+          weight_kg,
+          duration_seconds,
+          rest_seconds,
+          created_at,
+          updated_at,
+        ]
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        position:
+          type: integer
+          minimum: 0
+        sets:
+          type: integer
+          minimum: 1
+        reps:
+          type: [integer, "null"]
+        weight_kg:
+          type: [number, "null"]
+        duration_seconds:
+          type: [integer, "null"]
+        rest_seconds:
+          type: integer
+          minimum: 0
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+
+    WorkoutRoutine:
+      type: object
+      required: [id, name, notes, exercises, created_at, updated_at]
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        notes:
+          type: string
+        exercises:
+          type: array
+          items:
+            $ref: "#/components/schemas/WorkoutExercise"
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+
+    ErrorResponse:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+

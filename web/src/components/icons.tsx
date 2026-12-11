@@ -113,6 +113,19 @@ export function MealPlanIcon(props: IconProps) {
   );
 }
 
+/** Workouts — dumbbell. */
+export function DumbbellIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M6.5 6.5v11" />
+      <path d="M3.5 9v5" />
+      <path d="M17.5 6.5v11" />
+      <path d="M20.5 9v5" />
+      <path d="M6.5 12h11" />
+    </Icon>
+  );
+}
+
 /** Library — film reel. */
 export function FilmIcon(props: IconProps) {
   return (

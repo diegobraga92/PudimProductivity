@@ -41,6 +41,11 @@ func seedBackupTestData(t *testing.T, ctx context.Context, pool *pgxpool.Pool) {
 			('88888888-8888-8888-8888-888888888888', '66666666-6666-6666-6666-666666666666', 1, 'Mix and cook');
 		INSERT INTO pomodoro_sessions (id, user_id, focus_minutes, elapsed_s, started_at, completed_at) VALUES
 			('cccccccc-cccc-cccc-cccc-cccccccccccc', 'dev-user', 25, 1500, NOW(), NOW());
+		INSERT INTO workout_routines (id, name, notes) VALUES
+			('99999999-9999-9999-9999-999999999999', 'Upper body A', 'Warm up first');
+		INSERT INTO workout_exercises (id, routine_id, name, position, sets, reps, weight_kg, duration_seconds, rest_seconds) VALUES
+			('aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', '99999999-9999-9999-9999-999999999999', 'Bench press', 0, 4, 8, 80.5, NULL, 90),
+			('bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb', '99999999-9999-9999-9999-999999999999', 'Plank', 1, 3, NULL, NULL, 60, 45);
 	`
 	if _, err := pool.Exec(ctx, seed); err != nil {
 		t.Fatalf("seed data: %v", err)
@@ -78,6 +83,10 @@ func TestBackupRepository_ExportImportRoundTrip(t *testing.T) {
 	expectOne(t, bf.RowCounts, "recipe_ingredients")
 	expectOne(t, bf.RowCounts, "recipe_steps")
 	expectOne(t, bf.RowCounts, "pomodoro_sessions")
+	expectOne(t, bf.RowCounts, "workout_routines")
+	if bf.RowCounts["workout_exercises"] != 2 {
+		t.Fatalf("workout_exercises row count = %d, want 2", bf.RowCounts["workout_exercises"])
+	}
 	if bf.RowCounts["feature_flags"] < 1 {
 		t.Fatalf("feature_flags row count = %d, want >= 1 (seeded by migration)", bf.RowCounts["feature_flags"])
 	}
@@ -147,6 +156,23 @@ func TestBackupRepository_ExportImportRoundTrip(t *testing.T) {
 	}
 	if sub != "memoir" || score == nil || *score != 8.5 || scoreSource != "imdb" {
 		t.Fatalf("restored library item mismatch: subtype=%q score=%v score_source=%q", sub, score, scoreSource)
+	}
+
+	// Workout exercises must round-trip their nullable rep/duration columns and
+	// keep their parent routine foreign key.
+	var exerciseName, routineID string
+	var reps, duration *int
+	var weight *float64
+	if err := pool.QueryRow(ctx,
+		`SELECT routine_id, name, reps, weight_kg, duration_seconds
+		 FROM workout_exercises WHERE id = 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb'`,
+	).Scan(&routineID, &exerciseName, &reps, &weight, &duration); err != nil {
+		t.Fatalf("query restored workout exercise: %v", err)
+	}
+	if routineID != "99999999-9999-9999-9999-999999999999" || exerciseName != "Plank" ||
+		reps != nil || weight != nil || duration == nil || *duration != 60 {
+		t.Fatalf("restored workout exercise mismatch: routine=%q name=%q reps=%v weight=%v duration=%v",
+			routineID, exerciseName, reps, weight, duration)
 	}
 
 	// 5. Excluded tables are untouched by a restore.

@@ -1,6 +1,6 @@
 # PudimProductivity
 
-Personal productivity app with tasks, habits, pomodoro timer, focus soundscapes, recipes, and a media library. Everything stays in sync between web (React), desktop (Electron), and Android (Kotlin), with a Go backend.
+Personal productivity app with tasks, habits, pomodoro timer, focus soundscapes, recipes, workout routines, and a media library. Everything stays in sync between web (React), desktop (Electron), and Android (Kotlin), with a Go backend.
 
 
 ## Quick start (development)
@@ -37,6 +37,7 @@ Then open `http://<server-ip>:3000` from any device on the LAN. Ports are config
 - **Weekly planner** — with alarms: in-app toasts on web, native notifications on desktop, and local alarms on Android
 - **Pomodoro focus timer** and **soundscape** (ambient loops like rain and ocean) — web + desktop
 - **Recipes**
+- **Workout routines** — reusable templates with ordered exercises, sets, reps, weight, duration and rest, plus a bundled bilingual exercise catalog for name suggestions
 - **Media library** — movies, series, books and games, with CSV import and optional ratings pulled from OMDb / RAWG / IGDB (configured at runtime in Server Settings)
 - **Real-time sync** — changes push to every client over WebSocket. The Android app is local-first (SQLite) and catches up when it reconnects. The database always wins.
 

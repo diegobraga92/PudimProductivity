@@ -153,6 +153,36 @@ func TestWsEventsConformToContract(t *testing.T) {
 		{eventbus.EventMealPlanItemDeleted, map[string]interface{}{
 			"id": "00000000-0000-0000-0000-000000000001",
 		}},
+		{eventbus.EventWorkoutRoutineCreated, map[string]interface{}{
+			"id": "00000000-0000-0000-0000-000000000001", "name": "Upper body A", "notes": "Warm up first.",
+			"exercises": []map[string]interface{}{
+				{
+					"id": "00000000-0000-0000-0000-0000000000b1", "name": "Bench press", "position": 0,
+					"sets": 4, "reps": 8, "weight_kg": 80.5, "rest_seconds": 90,
+					"created_at": "2026-08-09T12:00:00Z", "updated_at": "2026-08-09T12:00:00Z",
+				},
+				{
+					"id": "00000000-0000-0000-0000-0000000000b2", "name": "Plank", "position": 1,
+					"sets": 3, "duration_seconds": 60, "rest_seconds": 45,
+					"created_at": "2026-08-09T12:00:00Z", "updated_at": "2026-08-09T12:00:00Z",
+				},
+			},
+			"created_at": "2026-08-09T12:00:00Z", "updated_at": "2026-08-09T12:00:00Z",
+		}},
+		{eventbus.EventWorkoutRoutineUpdated, map[string]interface{}{
+			"id": "00000000-0000-0000-0000-000000000001", "name": "Upper body A", "notes": "",
+			"exercises": []map[string]interface{}{
+				{
+					"id": "00000000-0000-0000-0000-0000000000b1", "name": "Bench press", "position": 0,
+					"sets": 5, "reps": 5, "weight_kg": 85, "rest_seconds": 120,
+					"created_at": "2026-08-09T12:00:00Z", "updated_at": "2026-08-09T12:05:00Z",
+				},
+			},
+			"created_at": "2026-08-09T12:00:00Z", "updated_at": "2026-08-09T12:05:00Z",
+		}},
+		{eventbus.EventWorkoutRoutineDeleted, map[string]interface{}{
+			"id": "00000000-0000-0000-0000-000000000001",
+		}},
 	}
 
 	for i, p := range payloads {

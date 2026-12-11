@@ -11,6 +11,9 @@ type WsEventType =
   | "task.merged"
   | "tasklist.shared"
   | "tasklist.unshared"
+  | "workout.routine.created"
+  | "workout.routine.updated"
+  | "workout.routine.deleted"
   | "presence.online"
   | "presence.offline"
   | "stale";

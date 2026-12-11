@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { syncClient, type WsEvent } from "../api/sync";
 import type { Task } from "../api/tasks";
+import { WORKOUTS_KEY } from "../api/workout";
 import { invalidateTaskLists, queryKeys } from "../utils/queryKeys";
 import {
   applyTaskDelete,
@@ -41,12 +42,18 @@ export function useLiveUpdates(): void {
       queryClient.invalidateQueries({ queryKey: queryKeys.scheduledTasks });
     };
 
+    // Workout events carry the full routine (or just an id for deletes); one refetch is enough.
+    const handleWorkoutChanged = () => {
+      queryClient.invalidateQueries({ queryKey: WORKOUTS_KEY });
+    };
+
     // Fell too far behind the event buffer: refetch everything, list buckets included.
     const handleStale = () => {
       queryClient.invalidateQueries({ queryKey: queryKeys.tasksAll });
       queryClient.invalidateQueries({ queryKey: queryKeys.taskListTasksAll });
       queryClient.invalidateQueries({ queryKey: queryKeys.habitCompletions });
       queryClient.invalidateQueries({ queryKey: queryKeys.scheduledTasks });
+      queryClient.invalidateQueries({ queryKey: WORKOUTS_KEY });
       invalidateTaskLists(queryClient);
     };
 
@@ -76,6 +83,9 @@ export function useLiveUpdates(): void {
       syncClient.on("task.merged", handleMerge),
       syncClient.on("tasklist.shared", handleShareChanged),
       syncClient.on("tasklist.unshared", handleShareChanged),
+      syncClient.on("workout.routine.created", handleWorkoutChanged),
+      syncClient.on("workout.routine.updated", handleWorkoutChanged),
+      syncClient.on("workout.routine.deleted", handleWorkoutChanged),
       syncClient.on("stale", handleStale),
     ];
 

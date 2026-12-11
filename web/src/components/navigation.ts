@@ -3,6 +3,7 @@ import {
   CalendarIcon,
   ClockIcon,
   DashboardIcon,
+  DumbbellIcon,
   FilmIcon,
   FolderIcon,
   HeartPulseIcon,
@@ -23,6 +24,7 @@ export type Page =
   | "soundscape"
   | "recipes"
   | "mealPlan"
+  | "workouts"
   | "library"
   | "health"
   | "settings";
@@ -43,6 +45,7 @@ export const NAV_ITEMS: NavItem[] = [
   { id: "soundscape", labelKey: "nav.sounds", icon: MusicIcon },
   { id: "recipes", labelKey: "nav.recipes", icon: UtensilsIcon },
   { id: "mealPlan", labelKey: "nav.mealPlan", icon: MealPlanIcon },
+  { id: "workouts", labelKey: "nav.workouts", icon: DumbbellIcon },
   { id: "library", labelKey: "nav.library", icon: FilmIcon },
 ];
 

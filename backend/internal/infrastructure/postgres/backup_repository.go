@@ -104,6 +104,16 @@ var backupTables = []backupTable{
 		idColumn: "id",
 		columns:  "id uuid, user_id text, focus_minutes integer, elapsed_s integer, started_at timestamptz, completed_at timestamptz",
 	},
+	{
+		name:     "workout_routines",
+		idColumn: "id",
+		columns:  "id uuid, name text, notes text, created_at timestamptz, updated_at timestamptz",
+	},
+	{
+		name:     "workout_exercises",
+		idColumn: "id",
+		columns:  "id uuid, routine_id uuid, name text, position integer, sets integer, reps integer, weight_kg numeric, duration_seconds integer, rest_seconds integer, created_at timestamptz, updated_at timestamptz",
+	},
 }
 
 // BackupRepository exports and restores the non-sensitive application data.

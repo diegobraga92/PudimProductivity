@@ -28,6 +28,7 @@ const Soundscape = lazy(() => import("./pages/Soundscape"));
 const RecipeList = lazy(() => import("./pages/RecipeList"));
 const RecipeDetail = lazy(() => import("./pages/RecipeDetail"));
 const MealPlanner = lazy(() => import("./pages/MealPlanner"));
+const Workout = lazy(() => import("./pages/Workout"));
 const Library = lazy(() => import("./pages/Library"));
 const ServerSettings = lazy(() => import("./pages/ServerSettings"));
 
@@ -107,6 +108,8 @@ function AppInner() {
               ))}
 
             {page === "mealPlan" && <MealPlanner />}
+
+            {page === "workouts" && <Workout />}
 
             {page === "library" && <Library />}
 

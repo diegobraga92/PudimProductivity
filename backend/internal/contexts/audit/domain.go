@@ -40,19 +40,24 @@ const (
 	ActionMealPlanItemDeleted  = "mealplan.item.deleted"
 	ActionMealPlanItemsCleared = "mealplan.items.cleared"
 
+	ActionWorkoutRoutineCreated = "workout.routine.created"
+	ActionWorkoutRoutineUpdated = "workout.routine.updated"
+	ActionWorkoutRoutineDeleted = "workout.routine.deleted"
+
 	ActionScoreProviderUpdated = "score_provider.updated"
 )
 
 // Resource constants to identify event domain.
 const (
-	ResourceTasks          = "tasks"
-	ResourceTaskLists      = "task_lists"
-	ResourceFeatures       = "feature_flags"
-	ResourcePomodoro       = "pomodoro"
-	ResourceLibraryItems   = "library_items"
-	ResourceRecipes        = "recipes"
-	ResourceMealPlanItems  = "meal_plan_items"
-	ResourceScoreProviders = "score_providers"
+	ResourceTasks           = "tasks"
+	ResourceTaskLists       = "task_lists"
+	ResourceFeatures        = "feature_flags"
+	ResourcePomodoro        = "pomodoro"
+	ResourceLibraryItems    = "library_items"
+	ResourceRecipes         = "recipes"
+	ResourceMealPlanItems   = "meal_plan_items"
+	ResourceWorkoutRoutines = "workout_routines"
+	ResourceScoreProviders  = "score_providers"
 )
 
 // Entry represents a single audit log record.

@@ -26,6 +26,7 @@ const SPECS = [
   ["tasks-v1.yaml", "tasks-v1.ts"],
   ["recipes-v1.yaml", "recipes-v1.ts"],
   ["mealplan-v1.yaml", "mealplan-v1.ts"],
+  ["workouts-v1.yaml", "workouts-v1.ts"],
   ["library-v1.yaml", "library-v1.ts"],
   ["admin-v1.yaml", "admin-v1.ts"],
 ];

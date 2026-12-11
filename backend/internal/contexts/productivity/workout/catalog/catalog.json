@@ -1,0 +1,2437 @@
+[
+  {
+    "id": "barbell-curl",
+    "source_id": "Barbell_Curl",
+    "names": {
+      "en": "Barbell Curl",
+      "pt-BR": "Rosca com barra"
+    },
+    "aliases": [
+      "bicep curl",
+      "rosca direta",
+      "rosca bíceps"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "dumbbell-bicep-curl",
+    "source_id": "Dumbbell_Bicep_Curl",
+    "names": {
+      "en": "Dumbbell Bicep Curl",
+      "pt-BR": "Rosca com halteres"
+    },
+    "aliases": [
+      "dumbbell curl",
+      "rosca alternada"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "hammer-curls",
+    "source_id": "Hammer_Curls",
+    "names": {
+      "en": "Hammer Curls",
+      "pt-BR": "Rosca martelo"
+    },
+    "aliases": [
+      "hammer curl",
+      "rosca neutra"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "alternate-hammer-curl",
+    "source_id": "Alternate_Hammer_Curl",
+    "names": {
+      "en": "Alternate Hammer Curl",
+      "pt-BR": "Rosca martelo alternada"
+    },
+    "aliases": [
+      "alternating hammer curl"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "concentration-curls",
+    "source_id": "Concentration_Curls",
+    "names": {
+      "en": "Concentration Curls",
+      "pt-BR": "Rosca concentrada"
+    },
+    "aliases": [
+      "concentration curl"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "preacher-curl",
+    "source_id": "Preacher_Curl",
+    "names": {
+      "en": "Preacher Curl",
+      "pt-BR": "Rosca Scott"
+    },
+    "aliases": [
+      "scott curl",
+      "rosca scott"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "cable-preacher-curl",
+    "source_id": "Cable_Preacher_Curl",
+    "names": {
+      "en": "Cable Preacher Curl",
+      "pt-BR": "Rosca Scott na polia"
+    },
+    "aliases": [
+      "preacher cable curl"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "ez-bar-curl",
+    "source_id": "EZ-Bar_Curl",
+    "names": {
+      "en": "EZ-Bar Curl",
+      "pt-BR": "Rosca com barra EZ"
+    },
+    "aliases": [
+      "ez bar curl",
+      "rosca barra w"
+    ],
+    "category": "strength",
+    "equipment": "ez-bar",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "close-grip-ez-bar-curl",
+    "source_id": "Close-Grip_EZ_Bar_Curl",
+    "names": {
+      "en": "Close-Grip EZ-Bar Curl",
+      "pt-BR": "Rosca com barra EZ pegada fechada"
+    },
+    "aliases": [
+      "close grip ez curl",
+      "Close-Grip EZ Bar Curl"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "incline-dumbbell-curl",
+    "source_id": "Incline_Dumbbell_Curl",
+    "names": {
+      "en": "Incline Dumbbell Curl",
+      "pt-BR": "Rosca inclinada com halteres"
+    },
+    "aliases": [
+      "incline curl"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "cable-hammer-curls-rope-attachment",
+    "source_id": "Cable_Hammer_Curls_-_Rope_Attachment",
+    "names": {
+      "en": "Cable Hammer Curls - Rope Attachment",
+      "pt-BR": "Rosca martelo na polia com corda"
+    },
+    "aliases": [
+      "rope hammer curl",
+      "rosca martelo corda"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "machine-bicep-curl",
+    "source_id": "Machine_Bicep_Curl",
+    "names": {
+      "en": "Machine Bicep Curl",
+      "pt-BR": "Rosca na máquina"
+    },
+    "aliases": [
+      "machine curl"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "biceps"
+    ]
+  },
+  {
+    "id": "triceps-pushdown",
+    "source_id": "Triceps_Pushdown",
+    "names": {
+      "en": "Triceps Pushdown",
+      "pt-BR": "Tríceps na polia"
+    },
+    "aliases": [
+      "cable pushdown",
+      "triceps pulley",
+      "tríceps pulley"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "rope-triceps-pushdown",
+    "source_id": "Triceps_Pushdown_-_Rope_Attachment",
+    "names": {
+      "en": "Rope Triceps Pushdown",
+      "pt-BR": "Tríceps na polia com corda"
+    },
+    "aliases": [
+      "rope pushdown",
+      "tríceps corda",
+      "Triceps Pushdown - Rope Attachment"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "v-bar-triceps-pushdown",
+    "source_id": "Triceps_Pushdown_-_V-Bar_Attachment",
+    "names": {
+      "en": "V-Bar Triceps Pushdown",
+      "pt-BR": "Tríceps na polia com barra V"
+    },
+    "aliases": [
+      "v bar pushdown",
+      "Triceps Pushdown - V-Bar Attachment"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "ez-bar-skullcrusher",
+    "source_id": "EZ-Bar_Skullcrusher",
+    "names": {
+      "en": "EZ-Bar Skullcrusher",
+      "pt-BR": "Tríceps testa com barra EZ"
+    },
+    "aliases": [
+      "skull crusher",
+      "tríceps testa"
+    ],
+    "category": "strength",
+    "equipment": "ez-bar",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "lying-triceps-press",
+    "source_id": "Lying_Triceps_Press",
+    "names": {
+      "en": "Lying Triceps Press",
+      "pt-BR": "Tríceps testa"
+    },
+    "aliases": [
+      "lying tricep extension"
+    ],
+    "category": "strength",
+    "equipment": "ez-bar",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "bench-dips",
+    "source_id": "Bench_Dips",
+    "names": {
+      "en": "Bench Dips",
+      "pt-BR": "Mergulho no banco"
+    },
+    "aliases": [
+      "bench dip",
+      "tríceps no banco"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "triceps-dip",
+    "source_id": "Dips_-_Triceps_Version",
+    "names": {
+      "en": "Triceps Dip",
+      "pt-BR": "Mergulho para tríceps"
+    },
+    "aliases": [
+      "tricep dip",
+      "paralelas tríceps",
+      "Dips - Triceps Version"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "parallel-bar-dip",
+    "source_id": "Parallel_Bar_Dip",
+    "names": {
+      "en": "Parallel Bar Dip",
+      "pt-BR": "Mergulho nas paralelas"
+    },
+    "aliases": [
+      "dip",
+      "paralelas"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "close-grip-barbell-bench-press",
+    "source_id": "Close-Grip_Barbell_Bench_Press",
+    "names": {
+      "en": "Close-Grip Barbell Bench Press",
+      "pt-BR": "Supino fechado"
+    },
+    "aliases": [
+      "close grip bench",
+      "supino pegada fechada"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "cable-rope-overhead-triceps-extension",
+    "source_id": "Cable_Rope_Overhead_Triceps_Extension",
+    "names": {
+      "en": "Cable Rope Overhead Triceps Extension",
+      "pt-BR": "Tríceps francês na polia com corda"
+    },
+    "aliases": [
+      "overhead rope extension",
+      "tríceps francês corda"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "seated-triceps-press",
+    "source_id": "Seated_Triceps_Press",
+    "names": {
+      "en": "Seated Triceps Press",
+      "pt-BR": "Tríceps sentado"
+    },
+    "aliases": [
+      "seated overhead extension"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "cable-one-arm-triceps-extension",
+    "source_id": "Cable_One_Arm_Tricep_Extension",
+    "names": {
+      "en": "Cable One-Arm Triceps Extension",
+      "pt-BR": "Extensão de tríceps unilateral na polia"
+    },
+    "aliases": [
+      "one arm tricep extension",
+      "Cable One Arm Tricep Extension"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "reverse-grip-triceps-pushdown",
+    "source_id": "Reverse_Grip_Triceps_Pushdown",
+    "names": {
+      "en": "Reverse-Grip Triceps Pushdown",
+      "pt-BR": "Tríceps na polia com pegada inversa"
+    },
+    "aliases": [
+      "reverse grip pushdown",
+      "Reverse Grip Triceps Pushdown"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "triceps"
+    ]
+  },
+  {
+    "id": "barbell-bench-press",
+    "source_id": "Barbell_Bench_Press_-_Medium_Grip",
+    "names": {
+      "en": "Barbell Bench Press",
+      "pt-BR": "Supino reto com barra"
+    },
+    "aliases": [
+      "bench press",
+      "supino reto",
+      "Barbell Bench Press - Medium Grip"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "dumbbell-bench-press",
+    "source_id": "Dumbbell_Bench_Press",
+    "names": {
+      "en": "Dumbbell Bench Press",
+      "pt-BR": "Supino reto com halteres"
+    },
+    "aliases": [
+      "dumbbell press",
+      "supino halteres"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "source_id": "Incline_Dumbbell_Press",
+    "names": {
+      "en": "Incline Dumbbell Press",
+      "pt-BR": "Supino inclinado com halteres"
+    },
+    "aliases": [
+      "incline dumbbell bench",
+      "supino inclinado halteres"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "barbell-incline-bench-press",
+    "source_id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "names": {
+      "en": "Barbell Incline Bench Press",
+      "pt-BR": "Supino inclinado com barra"
+    },
+    "aliases": [
+      "incline bench press",
+      "supino inclinado",
+      "Barbell Incline Bench Press - Medium Grip"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "decline-barbell-bench-press",
+    "source_id": "Decline_Barbell_Bench_Press",
+    "names": {
+      "en": "Decline Barbell Bench Press",
+      "pt-BR": "Supino declinado com barra"
+    },
+    "aliases": [
+      "decline bench press",
+      "supino declinado"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "decline-dumbbell-bench-press",
+    "source_id": "Decline_Dumbbell_Bench_Press",
+    "names": {
+      "en": "Decline Dumbbell Bench Press",
+      "pt-BR": "Supino declinado com halteres"
+    },
+    "aliases": [
+      "decline dumbbell press"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "dumbbell-flyes",
+    "source_id": "Dumbbell_Flyes",
+    "names": {
+      "en": "Dumbbell Flyes",
+      "pt-BR": "Crucifixo com halteres"
+    },
+    "aliases": [
+      "dumbbell fly",
+      "crucifixo"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "incline-dumbbell-flyes",
+    "source_id": "Incline_Dumbbell_Flyes",
+    "names": {
+      "en": "Incline Dumbbell Flyes",
+      "pt-BR": "Crucifixo inclinado com halteres"
+    },
+    "aliases": [
+      "incline fly",
+      "crucifixo inclinado"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "cable-crossover",
+    "source_id": "Cable_Crossover",
+    "names": {
+      "en": "Cable Crossover",
+      "pt-BR": "Crossover na polia"
+    },
+    "aliases": [
+      "cable fly",
+      "crossover"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "machine-chest-fly",
+    "source_id": "Butterfly",
+    "names": {
+      "en": "Machine Chest Fly",
+      "pt-BR": "Crucifixo na máquina"
+    },
+    "aliases": [
+      "pec deck",
+      "butterfly",
+      "voador",
+      "Butterfly"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "push-up",
+    "source_id": "Pushups",
+    "names": {
+      "en": "Push-Up",
+      "pt-BR": "Flexão de braço"
+    },
+    "aliases": [
+      "push up",
+      "pushup",
+      "flexão",
+      "Pushups"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "chest-dip",
+    "source_id": "Dips_-_Chest_Version",
+    "names": {
+      "en": "Chest Dip",
+      "pt-BR": "Mergulho para peito"
+    },
+    "aliases": [
+      "chest dip",
+      "paralelas peito",
+      "Dips - Chest Version"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "cable-chest-press",
+    "source_id": "Cable_Chest_Press",
+    "names": {
+      "en": "Cable Chest Press",
+      "pt-BR": "Supino na polia"
+    },
+    "aliases": [
+      "cable bench press"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "machine-bench-press",
+    "source_id": "Machine_Bench_Press",
+    "names": {
+      "en": "Machine Bench Press",
+      "pt-BR": "Supino na máquina"
+    },
+    "aliases": [
+      "machine chest press"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "incline-cable-flye",
+    "source_id": "Incline_Cable_Flye",
+    "names": {
+      "en": "Incline Cable Flye",
+      "pt-BR": "Crucifixo inclinado na polia"
+    },
+    "aliases": [
+      "incline cable fly"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "barbell-deadlift",
+    "source_id": "Barbell_Deadlift",
+    "names": {
+      "en": "Barbell Deadlift",
+      "pt-BR": "Levantamento terra"
+    },
+    "aliases": [
+      "deadlift",
+      "terra"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "lower back"
+    ]
+  },
+  {
+    "id": "romanian-deadlift",
+    "source_id": "Romanian_Deadlift",
+    "names": {
+      "en": "Romanian Deadlift",
+      "pt-BR": "Levantamento terra romeno"
+    },
+    "aliases": [
+      "rdl",
+      "romeno",
+      "stiff"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "sumo-deadlift",
+    "source_id": "Sumo_Deadlift",
+    "names": {
+      "en": "Sumo Deadlift",
+      "pt-BR": "Levantamento terra sumô"
+    },
+    "aliases": [
+      "sumo",
+      "terra sumô"
+    ],
+    "category": "powerlifting",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "trap-bar-deadlift",
+    "source_id": "Trap_Bar_Deadlift",
+    "names": {
+      "en": "Trap Bar Deadlift",
+      "pt-BR": "Levantamento terra com barra hexagonal"
+    },
+    "aliases": [
+      "hex bar deadlift",
+      "trap bar"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "bent-over-barbell-row",
+    "source_id": "Bent_Over_Barbell_Row",
+    "names": {
+      "en": "Bent-Over Barbell Row",
+      "pt-BR": "Remada curvada com barra"
+    },
+    "aliases": [
+      "barbell row",
+      "remada curvada",
+      "Bent Over Barbell Row"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "middle back"
+    ]
+  },
+  {
+    "id": "bent-over-dumbbell-row",
+    "source_id": "Bent_Over_Two-Dumbbell_Row",
+    "names": {
+      "en": "Bent-Over Dumbbell Row",
+      "pt-BR": "Remada curvada com halteres"
+    },
+    "aliases": [
+      "dumbbell row",
+      "remada halteres",
+      "Bent Over Two-Dumbbell Row"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "middle back"
+    ]
+  },
+  {
+    "id": "one-arm-dumbbell-row",
+    "source_id": "One-Arm_Dumbbell_Row",
+    "names": {
+      "en": "One-Arm Dumbbell Row",
+      "pt-BR": "Remada unilateral com halter"
+    },
+    "aliases": [
+      "single arm row",
+      "remada unilateral"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "middle back"
+    ]
+  },
+  {
+    "id": "seated-cable-row",
+    "source_id": "Seated_Cable_Rows",
+    "names": {
+      "en": "Seated Cable Row",
+      "pt-BR": "Remada baixa na polia"
+    },
+    "aliases": [
+      "cable row",
+      "remada baixa",
+      "Seated Cable Rows"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "middle back"
+    ]
+  },
+  {
+    "id": "wide-grip-lat-pulldown",
+    "source_id": "Wide-Grip_Lat_Pulldown",
+    "names": {
+      "en": "Wide-Grip Lat Pulldown",
+      "pt-BR": "Puxada frontal aberta"
+    },
+    "aliases": [
+      "lat pulldown",
+      "puxada aberta"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "pulldown",
+    "primary_muscles": [
+      "lats"
+    ]
+  },
+  {
+    "id": "close-grip-lat-pulldown",
+    "source_id": "Close-Grip_Front_Lat_Pulldown",
+    "names": {
+      "en": "Close-Grip Lat Pulldown",
+      "pt-BR": "Puxada frontal pegada fechada"
+    },
+    "aliases": [
+      "close grip pulldown",
+      "puxada fechada",
+      "Close-Grip Front Lat Pulldown"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "pulldown",
+    "primary_muscles": [
+      "lats"
+    ]
+  },
+  {
+    "id": "pull-up",
+    "source_id": "Pullups",
+    "names": {
+      "en": "Pull-Up",
+      "pt-BR": "Barra fixa"
+    },
+    "aliases": [
+      "pull up",
+      "pullup",
+      "barra fixa pronada",
+      "Pullups"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "pullup",
+    "primary_muscles": [
+      "lats"
+    ]
+  },
+  {
+    "id": "chin-up",
+    "source_id": "Chin-Up",
+    "names": {
+      "en": "Chin-Up",
+      "pt-BR": "Barra fixa supinada"
+    },
+    "aliases": [
+      "chin up",
+      "barra supinada"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "pullup",
+    "primary_muscles": [
+      "lats"
+    ]
+  },
+  {
+    "id": "inverted-row",
+    "source_id": "Inverted_Row",
+    "names": {
+      "en": "Inverted Row",
+      "pt-BR": "Remada invertida"
+    },
+    "aliases": [
+      "bodyweight row",
+      "remada invertida"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "middle back"
+    ]
+  },
+  {
+    "id": "t-bar-row",
+    "source_id": "T-Bar_Row_with_Handle",
+    "names": {
+      "en": "T-Bar Row",
+      "pt-BR": "Remada T"
+    },
+    "aliases": [
+      "t bar row",
+      "remada cavalinho",
+      "T-Bar Row with Handle"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "middle back"
+    ]
+  },
+  {
+    "id": "face-pull",
+    "source_id": "Face_Pull",
+    "names": {
+      "en": "Face Pull",
+      "pt-BR": "Face pull"
+    },
+    "aliases": [
+      "facepull",
+      "remada alta na corda"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "row",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "straight-arm-pulldown",
+    "source_id": "Straight-Arm_Pulldown",
+    "names": {
+      "en": "Straight-Arm Pulldown",
+      "pt-BR": "Puxada com braços estendidos"
+    },
+    "aliases": [
+      "straight arm pulldown"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "pulldown",
+    "primary_muscles": [
+      "lats"
+    ]
+  },
+  {
+    "id": "barbell-shrug",
+    "source_id": "Barbell_Shrug",
+    "names": {
+      "en": "Barbell Shrug",
+      "pt-BR": "Encolhimento com barra"
+    },
+    "aliases": [
+      "shrug",
+      "encolhimento"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "shrug",
+    "primary_muscles": [
+      "traps"
+    ]
+  },
+  {
+    "id": "dumbbell-shrug",
+    "source_id": "Dumbbell_Shrug",
+    "names": {
+      "en": "Dumbbell Shrug",
+      "pt-BR": "Encolhimento com halteres"
+    },
+    "aliases": [
+      "dumbbell shrug"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "shrug",
+    "primary_muscles": [
+      "traps"
+    ]
+  },
+  {
+    "id": "good-morning",
+    "source_id": "Good_Morning",
+    "names": {
+      "en": "Good Morning",
+      "pt-BR": "Good morning"
+    },
+    "aliases": [
+      "good morning"
+    ],
+    "category": "powerlifting",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "rack-pull",
+    "source_id": "Rack_Pulls",
+    "names": {
+      "en": "Rack Pull",
+      "pt-BR": "Rack pull"
+    },
+    "aliases": [
+      "rack pull",
+      "rack deadlift",
+      "Rack Pulls"
+    ],
+    "category": "powerlifting",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "lower back"
+    ]
+  },
+  {
+    "id": "barbell-shoulder-press",
+    "source_id": "Barbell_Shoulder_Press",
+    "names": {
+      "en": "Barbell Shoulder Press",
+      "pt-BR": "Desenvolvimento com barra"
+    },
+    "aliases": [
+      "shoulder press",
+      "desenvolvimento"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "standing-military-press",
+    "source_id": "Standing_Military_Press",
+    "names": {
+      "en": "Standing Military Press",
+      "pt-BR": "Desenvolvimento militar em pé"
+    },
+    "aliases": [
+      "military press",
+      "ohp"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "seated-military-press",
+    "source_id": "Seated_Barbell_Military_Press",
+    "names": {
+      "en": "Seated Military Press",
+      "pt-BR": "Desenvolvimento militar sentado"
+    },
+    "aliases": [
+      "seated military press",
+      "Seated Barbell Military Press"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "source_id": "Dumbbell_Shoulder_Press",
+    "names": {
+      "en": "Dumbbell Shoulder Press",
+      "pt-BR": "Desenvolvimento com halteres"
+    },
+    "aliases": [
+      "dumbbell press",
+      "desenvolvimento halteres"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "arnold-press",
+    "source_id": "Arnold_Dumbbell_Press",
+    "names": {
+      "en": "Arnold Press",
+      "pt-BR": "Desenvolvimento Arnold"
+    },
+    "aliases": [
+      "arnold press",
+      "Arnold Dumbbell Press"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "side-lateral-raise",
+    "source_id": "Side_Lateral_Raise",
+    "names": {
+      "en": "Side Lateral Raise",
+      "pt-BR": "Elevação lateral"
+    },
+    "aliases": [
+      "lateral raise",
+      "elevação lateral"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "raise",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "seated-lateral-raise",
+    "source_id": "Seated_Side_Lateral_Raise",
+    "names": {
+      "en": "Seated Lateral Raise",
+      "pt-BR": "Elevação lateral sentada"
+    },
+    "aliases": [
+      "seated lateral raise",
+      "Seated Side Lateral Raise"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "raise",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "front-dumbbell-raise",
+    "source_id": "Front_Dumbbell_Raise",
+    "names": {
+      "en": "Front Dumbbell Raise",
+      "pt-BR": "Elevação frontal com halteres"
+    },
+    "aliases": [
+      "front raise",
+      "elevação frontal"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "raise",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "reverse-flyes",
+    "source_id": "Reverse_Flyes",
+    "names": {
+      "en": "Reverse Flyes",
+      "pt-BR": "Crucifixo inverso"
+    },
+    "aliases": [
+      "rear delt fly",
+      "crucifixo inverso"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "cable-rear-delt-fly",
+    "source_id": "Cable_Rear_Delt_Fly",
+    "names": {
+      "en": "Cable Rear Delt Fly",
+      "pt-BR": "Crucifixo inverso na polia"
+    },
+    "aliases": [
+      "cable rear delt",
+      "posterior na polia"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "fly",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "upright-barbell-row",
+    "source_id": "Upright_Barbell_Row",
+    "names": {
+      "en": "Upright Barbell Row",
+      "pt-BR": "Remada alta com barra"
+    },
+    "aliases": [
+      "upright row",
+      "remada alta"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "raise",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "standing-dumbbell-upright-row",
+    "source_id": "Standing_Dumbbell_Upright_Row",
+    "names": {
+      "en": "Standing Dumbbell Upright Row",
+      "pt-BR": "Remada alta com halteres"
+    },
+    "aliases": [
+      "dumbbell upright row"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "raise",
+    "primary_muscles": [
+      "traps"
+    ]
+  },
+  {
+    "id": "external-rotation",
+    "source_id": "External_Rotation",
+    "names": {
+      "en": "External Rotation",
+      "pt-BR": "Rotação externa"
+    },
+    "aliases": [
+      "rotator cuff",
+      "rotação externa"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "raise",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "machine-shoulder-press",
+    "source_id": "Leverage_Shoulder_Press",
+    "names": {
+      "en": "Machine Shoulder Press",
+      "pt-BR": "Desenvolvimento na máquina"
+    },
+    "aliases": [
+      "machine shoulder press",
+      "Leverage Shoulder Press"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "handstand-push-up",
+    "source_id": "Handstand_Push-Ups",
+    "names": {
+      "en": "Handstand Push-Up",
+      "pt-BR": "Flexão de parada de mão"
+    },
+    "aliases": [
+      "handstand pushup",
+      "parada de mão",
+      "Handstand Push-Ups"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "press",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "barbell-back-squat",
+    "source_id": "Barbell_Full_Squat",
+    "names": {
+      "en": "Barbell Back Squat",
+      "pt-BR": "Agachamento livre com barra"
+    },
+    "aliases": [
+      "squat",
+      "back squat",
+      "agachamento",
+      "Barbell Full Squat"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "front-squat",
+    "source_id": "Front_Barbell_Squat",
+    "names": {
+      "en": "Front Squat",
+      "pt-BR": "Agachamento frontal"
+    },
+    "aliases": [
+      "front squat",
+      "agachamento frontal",
+      "Front Barbell Squat"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "goblet-squat",
+    "source_id": "Goblet_Squat",
+    "names": {
+      "en": "Goblet Squat",
+      "pt-BR": "Agachamento goblet"
+    },
+    "aliases": [
+      "goblet",
+      "agachamento goblet"
+    ],
+    "category": "strength",
+    "equipment": "kettlebell",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "bodyweight-squat",
+    "source_id": "Bodyweight_Squat",
+    "names": {
+      "en": "Bodyweight Squat",
+      "pt-BR": "Agachamento livre sem peso"
+    },
+    "aliases": [
+      "air squat",
+      "agachamento livre"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "box-squat",
+    "source_id": "Box_Squat",
+    "names": {
+      "en": "Box Squat",
+      "pt-BR": "Box squat"
+    },
+    "aliases": [
+      "box squat"
+    ],
+    "category": "powerlifting",
+    "equipment": "barbell",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "hack-squat",
+    "source_id": "Hack_Squat",
+    "names": {
+      "en": "Hack Squat",
+      "pt-BR": "Agachamento hack"
+    },
+    "aliases": [
+      "hack squat"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "leg-press",
+    "source_id": "Leg_Press",
+    "names": {
+      "en": "Leg Press",
+      "pt-BR": "Leg press"
+    },
+    "aliases": [
+      "leg press"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "leg-extension",
+    "source_id": "Leg_Extensions",
+    "names": {
+      "en": "Leg Extension",
+      "pt-BR": "Cadeira extensora"
+    },
+    "aliases": [
+      "leg extension",
+      "extensora",
+      "Leg Extensions"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "extension",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "lying-leg-curl",
+    "source_id": "Lying_Leg_Curls",
+    "names": {
+      "en": "Lying Leg Curl",
+      "pt-BR": "Mesa flexora"
+    },
+    "aliases": [
+      "lying leg curl",
+      "mesa flexora",
+      "Lying Leg Curls"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "seated-leg-curl",
+    "source_id": "Seated_Leg_Curl",
+    "names": {
+      "en": "Seated Leg Curl",
+      "pt-BR": "Cadeira flexora"
+    },
+    "aliases": [
+      "seated leg curl",
+      "flexora"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "standing-leg-curl",
+    "source_id": "Standing_Leg_Curl",
+    "names": {
+      "en": "Standing Leg Curl",
+      "pt-BR": "Flexora em pé"
+    },
+    "aliases": [
+      "standing leg curl"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "curl",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "stiff-legged-deadlift",
+    "source_id": "Stiff-Legged_Barbell_Deadlift",
+    "names": {
+      "en": "Stiff-Legged Deadlift",
+      "pt-BR": "Stiff com barra"
+    },
+    "aliases": [
+      "stiff leg deadlift",
+      "stiff",
+      "Stiff-Legged Barbell Deadlift"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "barbell-lunge",
+    "source_id": "Barbell_Lunge",
+    "names": {
+      "en": "Barbell Lunge",
+      "pt-BR": "Avanço com barra"
+    },
+    "aliases": [
+      "lunge",
+      "avanço"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "dumbbell-lunge",
+    "source_id": "Dumbbell_Lunges",
+    "names": {
+      "en": "Dumbbell Lunge",
+      "pt-BR": "Avanço com halteres"
+    },
+    "aliases": [
+      "dumbbell lunge",
+      "passada",
+      "Dumbbell Lunges"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "barbell-walking-lunge",
+    "source_id": "Barbell_Walking_Lunge",
+    "names": {
+      "en": "Barbell Walking Lunge",
+      "pt-BR": "Avanço caminhando com barra"
+    },
+    "aliases": [
+      "walking lunge",
+      "passada caminhando"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "split-squat",
+    "source_id": "Split_Squats",
+    "names": {
+      "en": "Split Squat",
+      "pt-BR": "Agachamento split"
+    },
+    "aliases": [
+      "split squat",
+      "agachamento búlgaro",
+      "Split Squats"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "barbell-step-up",
+    "source_id": "Barbell_Step_Ups",
+    "names": {
+      "en": "Barbell Step-Up",
+      "pt-BR": "Subida no banco com barra"
+    },
+    "aliases": [
+      "step up",
+      "step-up",
+      "Barbell Step Ups"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "dumbbell-step-up",
+    "source_id": "Dumbbell_Step_Ups",
+    "names": {
+      "en": "Dumbbell Step-Up",
+      "pt-BR": "Subida no banco com halteres"
+    },
+    "aliases": [
+      "dumbbell step up",
+      "Dumbbell Step Ups"
+    ],
+    "category": "strength",
+    "equipment": "dumbbell",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "standing-calf-raise",
+    "source_id": "Standing_Calf_Raises",
+    "names": {
+      "en": "Standing Calf Raise",
+      "pt-BR": "Panturrilha em pé"
+    },
+    "aliases": [
+      "calf raise",
+      "panturrilha em pé",
+      "Standing Calf Raises"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ]
+  },
+  {
+    "id": "seated-calf-raise",
+    "source_id": "Seated_Calf_Raise",
+    "names": {
+      "en": "Seated Calf Raise",
+      "pt-BR": "Panturrilha sentada"
+    },
+    "aliases": [
+      "seated calf raise",
+      "panturrilha sentada"
+    ],
+    "category": "strength",
+    "equipment": "machine",
+    "movement_pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ]
+  },
+  {
+    "id": "barbell-seated-calf-raise",
+    "source_id": "Barbell_Seated_Calf_Raise",
+    "names": {
+      "en": "Barbell Seated Calf Raise",
+      "pt-BR": "Panturrilha sentada com barra"
+    },
+    "aliases": [
+      "barbell calf raise"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "calf",
+    "primary_muscles": [
+      "calves"
+    ]
+  },
+  {
+    "id": "barbell-hip-thrust",
+    "source_id": "Barbell_Hip_Thrust",
+    "names": {
+      "en": "Barbell Hip Thrust",
+      "pt-BR": "Elevação pélvica com barra"
+    },
+    "aliases": [
+      "hip thrust",
+      "elevação pélvica"
+    ],
+    "category": "powerlifting",
+    "equipment": "barbell",
+    "movement_pattern": "bridge",
+    "primary_muscles": [
+      "glutes"
+    ]
+  },
+  {
+    "id": "barbell-glute-bridge",
+    "source_id": "Barbell_Glute_Bridge",
+    "names": {
+      "en": "Barbell Glute Bridge",
+      "pt-BR": "Ponte de glúteo com barra"
+    },
+    "aliases": [
+      "glute bridge",
+      "ponte glúteo"
+    ],
+    "category": "powerlifting",
+    "equipment": "barbell",
+    "movement_pattern": "bridge",
+    "primary_muscles": [
+      "glutes"
+    ]
+  },
+  {
+    "id": "single-leg-glute-bridge",
+    "source_id": "Single_Leg_Glute_Bridge",
+    "names": {
+      "en": "Single-Leg Glute Bridge",
+      "pt-BR": "Ponte de glúteo unilateral"
+    },
+    "aliases": [
+      "single leg bridge",
+      "Single Leg Glute Bridge"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "bridge",
+    "primary_muscles": [
+      "glutes"
+    ]
+  },
+  {
+    "id": "step-up-with-knee-raise",
+    "source_id": "Step-up_with_Knee_Raise",
+    "names": {
+      "en": "Step-Up with Knee Raise",
+      "pt-BR": "Subida no banco com joelho alto"
+    },
+    "aliases": [
+      "step up knee raise",
+      "Step-up with Knee Raise"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "lunge",
+    "primary_muscles": [
+      "glutes"
+    ]
+  },
+  {
+    "id": "plank",
+    "source_id": "Plank",
+    "names": {
+      "en": "Plank",
+      "pt-BR": "Prancha"
+    },
+    "aliases": [
+      "plank",
+      "prancha"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "side-plank",
+    "source_id": "Side_Bridge",
+    "names": {
+      "en": "Side Plank",
+      "pt-BR": "Prancha lateral"
+    },
+    "aliases": [
+      "side plank",
+      "side bridge",
+      "prancha lateral",
+      "Side Bridge"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "crunch",
+    "source_id": "Crunches",
+    "names": {
+      "en": "Crunch",
+      "pt-BR": "Abdominal crunch"
+    },
+    "aliases": [
+      "crunch",
+      "abdominal",
+      "Crunches"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "bicycle-crunch",
+    "source_id": "Air_Bike",
+    "names": {
+      "en": "Bicycle Crunch",
+      "pt-BR": "Abdominal bicicleta"
+    },
+    "aliases": [
+      "bicycle crunch",
+      "air bike",
+      "abdominal bicicleta",
+      "Air Bike"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "reverse-crunch",
+    "source_id": "Reverse_Crunch",
+    "names": {
+      "en": "Reverse Crunch",
+      "pt-BR": "Abdominal inverso"
+    },
+    "aliases": [
+      "reverse crunch"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "hanging-leg-raise",
+    "source_id": "Hanging_Leg_Raise",
+    "names": {
+      "en": "Hanging Leg Raise",
+      "pt-BR": "Elevação de pernas suspenso"
+    },
+    "aliases": [
+      "leg raise",
+      "elevação de pernas"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "russian-twist",
+    "source_id": "Russian_Twist",
+    "names": {
+      "en": "Russian Twist",
+      "pt-BR": "Rotação russa"
+    },
+    "aliases": [
+      "russian twist",
+      "rotação russa"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "ab-roller",
+    "source_id": "Ab_Roller",
+    "names": {
+      "en": "Ab Roller",
+      "pt-BR": "Roda abdominal"
+    },
+    "aliases": [
+      "ab wheel",
+      "roda abdominal"
+    ],
+    "category": "strength",
+    "equipment": "other",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "barbell-ab-rollout",
+    "source_id": "Barbell_Ab_Rollout",
+    "names": {
+      "en": "Barbell Ab Rollout",
+      "pt-BR": "Abdominal com roda e barra"
+    },
+    "aliases": [
+      "barbell rollout"
+    ],
+    "category": "strength",
+    "equipment": "barbell",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "mountain-climbers",
+    "source_id": "Mountain_Climbers",
+    "names": {
+      "en": "Mountain Climbers",
+      "pt-BR": "Mountain climber"
+    },
+    "aliases": [
+      "mountain climber"
+    ],
+    "category": "cardio",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "cable-crunch",
+    "source_id": "Cable_Crunch",
+    "names": {
+      "en": "Cable Crunch",
+      "pt-BR": "Abdominal na polia"
+    },
+    "aliases": [
+      "cable crunch"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "oblique-crunch",
+    "source_id": "Oblique_Crunches",
+    "names": {
+      "en": "Oblique Crunch",
+      "pt-BR": "Abdominal oblíquo"
+    },
+    "aliases": [
+      "oblique crunch",
+      "Oblique Crunches"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "decline-crunch",
+    "source_id": "Decline_Crunch",
+    "names": {
+      "en": "Decline Crunch",
+      "pt-BR": "Abdominal declinado"
+    },
+    "aliases": [
+      "decline crunch"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "dead-bug",
+    "source_id": "Dead_Bug",
+    "names": {
+      "en": "Dead Bug",
+      "pt-BR": "Dead bug"
+    },
+    "aliases": [
+      "dead bug"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "pallof-press",
+    "source_id": "Pallof_Press",
+    "names": {
+      "en": "Pallof Press",
+      "pt-BR": "Pallof press"
+    },
+    "aliases": [
+      "pallof press"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "cable-wood-chop",
+    "source_id": "Standing_Cable_Wood_Chop",
+    "names": {
+      "en": "Cable Wood Chop",
+      "pt-BR": "Wood chop na polia"
+    },
+    "aliases": [
+      "wood chop",
+      "woodchop",
+      "Standing Cable Wood Chop"
+    ],
+    "category": "strength",
+    "equipment": "cable",
+    "movement_pattern": "core",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "farmer-s-walk",
+    "source_id": "Farmers_Walk",
+    "names": {
+      "en": "Farmer's Walk",
+      "pt-BR": "Caminhada do fazendeiro"
+    },
+    "aliases": [
+      "farmer walk",
+      "farmers carry",
+      "caminhada do fazendeiro"
+    ],
+    "category": "strength",
+    "equipment": "other",
+    "movement_pattern": "carry",
+    "primary_muscles": [
+      "forearms"
+    ]
+  },
+  {
+    "id": "burpee",
+    "source_id": "Burpees",
+    "names": {
+      "en": "Burpee",
+      "pt-BR": "Burpee"
+    },
+    "aliases": [
+      "burpees",
+      "Burpees"
+    ],
+    "category": "cardio",
+    "equipment": "bodyweight",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "jumping-jack",
+    "source_id": "Jumping_Jacks",
+    "names": {
+      "en": "Jumping Jack",
+      "pt-BR": "Polichinelo"
+    },
+    "aliases": [
+      "jumping jacks",
+      "polichinelo",
+      "Jumping Jacks"
+    ],
+    "category": "cardio",
+    "equipment": "bodyweight",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "kettlebell-swing",
+    "source_id": "One-Arm_Kettlebell_Swings",
+    "names": {
+      "en": "Kettlebell Swing",
+      "pt-BR": "Balanço com kettlebell"
+    },
+    "aliases": [
+      "kettlebell swing",
+      "swing",
+      "One-Arm Kettlebell Swings"
+    ],
+    "category": "strength",
+    "equipment": "kettlebell",
+    "movement_pattern": "hinge",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "kettlebell-thruster",
+    "source_id": "Kettlebell_Thruster",
+    "names": {
+      "en": "Kettlebell Thruster",
+      "pt-BR": "Thruster com kettlebell"
+    },
+    "aliases": [
+      "kettlebell thruster"
+    ],
+    "category": "strength",
+    "equipment": "kettlebell",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "kettlebell-turkish-get-up",
+    "source_id": "Kettlebell_Turkish_Get-Up_Squat_style",
+    "names": {
+      "en": "Kettlebell Turkish Get-Up",
+      "pt-BR": "Levantamento turco com kettlebell"
+    },
+    "aliases": [
+      "turkish get up",
+      "get up",
+      "Kettlebell Turkish Get-Up (Squat style)"
+    ],
+    "category": "strength",
+    "equipment": "kettlebell",
+    "movement_pattern": "other",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "rowing-machine",
+    "source_id": "Rowing_Stationary",
+    "names": {
+      "en": "Rowing Machine",
+      "pt-BR": "Remo ergômetro"
+    },
+    "aliases": [
+      "rower",
+      "rowing",
+      "remo",
+      "Rowing, Stationary"
+    ],
+    "category": "cardio",
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "treadmill-run",
+    "source_id": "Running_Treadmill",
+    "names": {
+      "en": "Treadmill Run",
+      "pt-BR": "Corrida na esteira"
+    },
+    "aliases": [
+      "treadmill",
+      "corrida esteira",
+      "Running, Treadmill"
+    ],
+    "category": "cardio",
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "treadmill-walk",
+    "source_id": "Walking_Treadmill",
+    "names": {
+      "en": "Treadmill Walk",
+      "pt-BR": "Caminhada na esteira"
+    },
+    "aliases": [
+      "treadmill walk",
+      "caminhada esteira",
+      "Walking, Treadmill"
+    ],
+    "category": "cardio",
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "stationary-bike",
+    "source_id": "Bicycling_Stationary",
+    "names": {
+      "en": "Stationary Bike",
+      "pt-BR": "Bicicleta ergométrica"
+    },
+    "aliases": [
+      "bike",
+      "cycling",
+      "bicicleta",
+      "Bicycling, Stationary"
+    ],
+    "category": "cardio",
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "elliptical-trainer",
+    "source_id": "Elliptical_Trainer",
+    "names": {
+      "en": "Elliptical Trainer",
+      "pt-BR": "Elíptico"
+    },
+    "aliases": [
+      "elliptical",
+      "elíptico"
+    ],
+    "category": "cardio",
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "stairmaster",
+    "source_id": "Stairmaster",
+    "names": {
+      "en": "Stairmaster",
+      "pt-BR": "Simulador de escada"
+    },
+    "aliases": [
+      "stair climber",
+      "escada"
+    ],
+    "category": "cardio",
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "battling-ropes",
+    "source_id": "Battling_Ropes",
+    "names": {
+      "en": "Battling Ropes",
+      "pt-BR": "Cordas navais"
+    },
+    "aliases": [
+      "battle ropes",
+      "cordas"
+    ],
+    "category": "cardio",
+    "equipment": "other",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "shoulders"
+    ]
+  },
+  {
+    "id": "box-jump",
+    "source_id": "Box_Jump_Multiple_Response",
+    "names": {
+      "en": "Box Jump",
+      "pt-BR": "Box jump"
+    },
+    "aliases": [
+      "box jumps",
+      "Box Jump (Multiple Response)"
+    ],
+    "category": "plyometrics",
+    "equipment": "bodyweight",
+    "movement_pattern": "other",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  },
+  {
+    "id": "jump-squat",
+    "source_id": "Freehand_Jump_Squat",
+    "names": {
+      "en": "Jump Squat",
+      "pt-BR": "Agachamento com salto"
+    },
+    "aliases": [
+      "jump squat",
+      "agachamento salto",
+      "Freehand Jump Squat"
+    ],
+    "category": "strength",
+    "equipment": "bodyweight",
+    "movement_pattern": "squat",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "jump-rope",
+    "source_id": "Rope_Jumping",
+    "names": {
+      "en": "Jump Rope",
+      "pt-BR": "Pular corda"
+    },
+    "aliases": [
+      "jump rope",
+      "skipping",
+      "pular corda",
+      "Rope Jumping"
+    ],
+    "category": "cardio",
+    "equipment": "other",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "sledgehammer-swing",
+    "source_id": "Sledgehammer_Swings",
+    "names": {
+      "en": "Sledgehammer Swing",
+      "pt-BR": "Golpe com marreta"
+    },
+    "aliases": [
+      "sledgehammer",
+      "marreta",
+      "Sledgehammer Swings"
+    ],
+    "category": "plyometrics",
+    "equipment": "other",
+    "movement_pattern": "other",
+    "primary_muscles": [
+      "abdominals"
+    ]
+  },
+  {
+    "id": "prowler-sprint",
+    "source_id": "Prowler_Sprint",
+    "names": {
+      "en": "Prowler Sprint",
+      "pt-BR": "Prowler sprint"
+    },
+    "aliases": [
+      "prowler",
+      "sled push"
+    ],
+    "category": "cardio",
+    "equipment": "other",
+    "movement_pattern": "cardio",
+    "primary_muscles": [
+      "hamstrings"
+    ]
+  }
+]

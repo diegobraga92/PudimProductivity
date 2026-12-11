@@ -31,6 +31,10 @@ const (
 	EventMealPlanItemUpdated EventType = "mealplan.item.updated"
 	EventMealPlanItemDeleted EventType = "mealplan.item.deleted"
 
+	EventWorkoutRoutineCreated EventType = "workout.routine.created"
+	EventWorkoutRoutineUpdated EventType = "workout.routine.updated"
+	EventWorkoutRoutineDeleted EventType = "workout.routine.deleted"
+
 	EventTaskListShared   EventType = "tasklist.shared"
 	EventTaskListUnshared EventType = "tasklist.unshared"
 	EventTaskMerged       EventType = "task.merged"

@@ -32,6 +32,7 @@ import (
 	"github.com/diegobraga92/pudimproductivity/backend/internal/contexts/productivity/pomodoro"
 	"github.com/diegobraga92/pudimproductivity/backend/internal/contexts/productivity/task"
 	"github.com/diegobraga92/pudimproductivity/backend/internal/contexts/productivity/tasklist"
+	"github.com/diegobraga92/pudimproductivity/backend/internal/contexts/productivity/workout"
 	"github.com/diegobraga92/pudimproductivity/backend/internal/infrastructure/featureflag"
 	"github.com/diegobraga92/pudimproductivity/backend/internal/infrastructure/postgres"
 	"github.com/diegobraga92/pudimproductivity/backend/internal/infrastructure/storage"
@@ -240,6 +241,10 @@ func main() {
 
 	if pool != nil {
 		mealplan.RegisterMealPlanRoutes(r, postgres.NewMealPlanRepository(pool), auditService, composite)
+	}
+
+	if pool != nil {
+		workout.RegisterWorkoutRoutes(r, postgres.NewWorkoutRepository(pool), auditService, composite)
 	}
 
 	if pool != nil {
