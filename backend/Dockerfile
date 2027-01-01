@@ -1,4 +1,4 @@
-FROM golang:1.27.3-alpine AS builder
+FROM golang:1.27.5-alpine AS builder
 
 RUN apk add --no-cache ca-certificates
 
@@ -15,7 +15,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
     -o /build/server \
     ./cmd/server
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk upgrade --no-cache && apk add --no-cache ca-certificates tzdata
 
